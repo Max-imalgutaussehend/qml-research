@@ -68,11 +68,11 @@ def small(source: str = "published") -> None:
 
 
 def small_retrain(steps: int, source: str = "published", mode: str = "low-order",
-                  datasets=config.SMALL) -> None:
+                  datasets=config.SMALL, extra: bool = False) -> None:
     """Prune, retrain the kept angles, evaluate exactly."""
     from .retrain import retrain
 
-    suffix = "" if mode == "low-order" else f"_{mode}"
+    suffix = ("" if mode == "low-order" else f"_{mode}") + ("_extra" if extra else "")
     target = OUTPUTS / f"retrain_16bit_{source}{suffix}.csv"
     rows = []
     plan = [(1.0, "top", 0)]
@@ -80,6 +80,8 @@ def small_retrain(steps: int, source: str = "published", mode: str = "low-order"
         plan += [(fraction, "top", 0), (fraction, "covariance", 0)]
         plan += [(fraction, "random", seed) for seed in range(3)]
     plan += [(0.0, "top", 0)]
+    if extra:  # fractions needed for the second hardware run
+        plan = [(0.1, "top", 0), (0.25, "top", 0)] + [(0.1, "random", k) for k in range(3)]
     for dataset in datasets:
         gate_list, _, spin_sym = gates.for_model("IqpSimulator", dataset)
         theta = train.load("IqpSimulator", dataset, source)["theta"]
@@ -137,24 +139,28 @@ def big(datasets, fractions=FRACTIONS) -> None:
                 _append(rows, row, target)
 
 
-def big_retrain(datasets, steps: int) -> None:
+def big_retrain(datasets, steps: int, seeds=(0,), fractions=(0.01, 0.05)) -> None:
+    """Retrain pruned large circuits; the seed picks the random gates and the optimiser noise."""
     from .retrain import retrain
 
     for dataset in datasets:
-        target = OUTPUTS / f"retrain_{dataset}.csv"
+        extra = seeds != (0,) or fractions != (0.01, 0.05)
+        target = OUTPUTS / (f"retrain_{dataset}_seeds.csv" if extra else f"retrain_{dataset}.csv")
         rows = []
         gate_list, theta, pairs, batches = _large_setup(dataset)
         train_data = data.load(dataset, "train")
-        for fraction in (0.01, 0.05):
-            for selection in ("top", "random"):
-                mask = sparsify.keep_mask(theta, gate_list, fraction, selection, "low-order",
-                                          0, train_data)
-                started = time.time()
-                new, run = retrain(dataset, gate_list, theta, mask, train_data, steps, 0)
-                file = _theta_file(dataset, "low-order", fraction, selection, 0, "published")
-                file.parent.mkdir(parents=True, exist_ok=True)
-                np.savez(file, theta=new)
-                for metrics in _large_metrics(new, pairs, batches):
-                    row = {"dataset": dataset, "fraction": fraction, "selection": selection,
-                           "steps": run, "seconds": round(time.time() - started, 1), **metrics}
-                    _append(rows, row, target)
+        for seed in seeds:
+            for fraction in fractions:
+                for selection in ("top", "random"):
+                    mask = sparsify.keep_mask(theta, gate_list, fraction, selection, "low-order",
+                                              seed, train_data)
+                    started = time.time()
+                    new, run = retrain(dataset, gate_list, theta, mask, train_data, steps, seed)
+                    file = _theta_file(dataset, "low-order", fraction, selection, seed, "published")
+                    file.parent.mkdir(parents=True, exist_ok=True)
+                    np.savez(file, theta=new)
+                    for metrics in _large_metrics(new, pairs, batches):
+                        row = {"dataset": dataset, "fraction": fraction, "selection": selection,
+                               "seed": seed, "steps": run,
+                               "seconds": round(time.time() - started, 1), **metrics}
+                        _append(rows, row, target)

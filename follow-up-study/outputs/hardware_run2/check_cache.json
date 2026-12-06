@@ -1,0 +1,212 @@
+{
+  "v2:fde2fc0cc81fcfc727c05377fcd6a337449da7fb05087d740ef1f11bfee5b10b": {
+    "tvd_to_exact": 5.372314568663209e-10,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:eecca67f1df3c7ff8e2325df99300a14b11a0025036f3e0eefe0caa8a9c15272": {
+    "tvd_to_exact": 1.2259762335835707e-09,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:818f9cf6f323129282f931bd6016ff10d65ff77b97b604d96de05f6292192c84": {
+    "tvd_to_exact": 3.0874561190002066e-10,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:197cb6d1300d9ec59740bcbd14cf9c6fb8962cfd87c47de8471f46c0a595c499": {
+    "tvd_to_exact": 3.2950756311123263e-10,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:4ee3219abc362d9ea04e3588cd1c2d58145ca94ca2df613a6c11d82d35aa006d": {
+    "tvd_to_exact": 6.422851423945543e-11,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:61a770989025b28bd0aa6578016212d5f5907263bff6a39546b7124ac55f72ee": {
+    "tvd_to_exact": 4.6765512209133804e-11,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:4e43c5a705e4f3486c1aca8822c58347e9c77b98a992071d9c44cbd8821b3f6b": {
+    "tvd_to_exact": 4.64064798505179e-11,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:8d58ccb429c74a0e8c4d439cfc8f59798aa13b5c5f845a34f6dfdd97edd8eba9": {
+    "tvd_to_exact": 2.902836141985406e-11,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:bc5c50ff9d800e01e54d15c154cd2268e0833085ae53e4406bb61d8a4c699b2d": {
+    "tvd_to_exact": 3.246157431355858e-14,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:8110088e866c704ff8b27dabf2346423960a26e9e1556587b63fa7a83ca9042c": {
+    "tvd_to_exact": 3.246157431355858e-14,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:893cedfa557182ae6ce64d4dde5fa70bc35aa45c1e43880c5fbfa8eebe863894": {
+    "tvd_to_exact": 9.216994496195646e-11,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:783166f8c10a8583b7e90b15224bb5ce8e76275f810799214ee03181d58471e3": {
+    "tvd_to_exact": 6.843631228857932e-11,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:5efd415b3899a527fc3f1698b95f69a46e3cb9fee56bd85fdd614f9bfb506c02": {
+    "tvd_to_exact": 6.839718398647228e-11,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:cb9956682676e2987c06b43f0311e4dad1f75d4b7efc783367d9b9eef4cd13a0": {
+    "tvd_to_exact": 1.4628904599361882e-11,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:ce0e4b977d76d454e545ed30485743ce54ddaae4c22b47fb96e6c38559a0efef": {
+    "tvd_to_exact": 5.635535560817855e-13,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:9f9192976c33004423742917004c8157519a079578a6ac586f777c1b0226279a": {
+    "tvd_to_exact": 8.57017869271363e-13,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:8dcaeb018e54bcf308584b029aebc2069ee123aa3b7b43cdcc453b3d7f16a489": {
+    "tvd_to_exact": 4.672612595701437e-15,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:81469e44ab6a6d5669d5c0d0e3dd8a6e89db881c36eb5fb6b7fcfea44ddff894": {
+    "tvd_to_exact": 2.2675534482949905e-15,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:36558a5190eb3c40ec64c2201d78afcc9cbefcb078b175b4d7ea868451ee87fb": {
+    "tvd_to_exact": 2.36617634563538e-15,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:cc4832e8257927479fd651c85df5785c940928fd4468dbc8768cb8fddea8ae25": {
+    "tvd_to_exact": 1.780596796175129e-11,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:8889bab6ac67e1e1758384c94458490037fb5fc6244ac48ea71ba28f999f1536": {
+    "tvd_to_exact": 8.530939636859619e-12,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:c7833dbc6fa71e9e9ee411ca8d386a8dff38b80ba5f1e1ecdea110ca73393a7e": {
+    "tvd_to_exact": 1.3483363424040703e-09,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:43a93c7ce1f8390990d7e8402fa740bf011d62c803ddeb627051776f961bbbc3": {
+    "tvd_to_exact": 2.0700174301761342e-09,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:031a9ddd6d6133a821f79d2b02d692d660763e8dabf0dc4af72ab6a74857e0d7": {
+    "tvd_to_exact": 4.177793146146262e-10,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:50214e0126645f9685ae31c30494b8dc09c4271ddf89489aee6a0ba856c82f44": {
+    "tvd_to_exact": 3.402616064079024e-10,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:e291fcc0fed98d010b2fe4b24fb2e667ef43cb6498a42c416801c15bfdea8c2d": {
+    "tvd_to_exact": 2.4324271758128283e-11,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:c2da3b9e9dca827759d40f6cde7cd96f8798444e52b59789f07451abd33449a6": {
+    "tvd_to_exact": 3.741612734523465e-11,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:8354d9246d356be0e80fc9a654988d0da79618ce1a5fcfe1c1d4a55f93ea6018": {
+    "tvd_to_exact": 1.2107980888058683e-15,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:7dff7ce771fbbb863bd497e3745bd0d96e6a7d690d3e71960b7a41e366a6d7a7": {
+    "tvd_to_exact": 1.2107980888058683e-15,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:fec23b05856626cf351cb47be84ed29571f17cc0e7ac0e297410b1ddb04789dd": {
+    "tvd_to_exact": 6.130077609300588e-16,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:39449fdbbd34025458ce4c7f2d55aa6c2573f4505f4810addb58b5eee83bd991": {
+    "tvd_to_exact": 6.130077609300588e-16,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:b9859109458e6be7f6d6a6ed77c3a0943ada76a7d75da2829b1498da518615d1": {
+    "tvd_to_exact": 5.0519983397833156e-11,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:d5885830e8250575b5c3704b9e346dbeb1f1f8257090af21d81ace46833657af": {
+    "tvd_to_exact": 3.717034471243568e-11,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:3d5ac3d30bc9c53027d9818aada8de7f82ea567c69853694ae5e97d39e3175e8": {
+    "tvd_to_exact": 1.4139200911606035e-11,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:db51e4f2a2a633f6b31fd3fcf0b63201140bc0d0c638d5171b4d4c1f6fe2e47b": {
+    "tvd_to_exact": 8.599111887548524e-14,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:330b97d5bdca248648b685d8e62bbbb66880e50b035288f22f250466eba6aae9": {
+    "tvd_to_exact": 1.1211580282492532e-15,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:57a6d07c9bbe0f25581bb7dbc3116682ce71058a7f35399598eda0658cd78621": {
+    "tvd_to_exact": 8.188803514919738e-16,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:f6a4c05b7b09711e2896b569b7aa202d2f95bb0c8c05324d6f145578d5b598ac": {
+    "tvd_to_exact": 6.097131043759704e-16,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:756bcd0a2d1d6c962f12457fc7ba8bf9f1879e10a42e2c32c868bb62b8137e8a": {
+    "tvd_to_exact": 6.769995371373538e-16,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:8900af856cff99864422575073cb541b6f7444c364d3e00408937b016acc751d": {
+    "tvd_to_exact": 7.483974245011249e-16,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:03e993a047f3590061c6abf3a64e1ec9dbb5e20975f1c2ab5d5f83f245cc2f95": {
+    "tvd_to_exact": 4.0851288876102284e-12,
+    "bond": 256,
+    "ok": true
+  },
+  "v2:8a8c0077b341c9118fa701bc00ced8e8ee7d6b68a9b140ac8aa9c969bff9a5d0": {
+    "tvd_to_exact": 4.0851288876102284e-12,
+    "bond": 256,
+    "ok": true
+  }
+}

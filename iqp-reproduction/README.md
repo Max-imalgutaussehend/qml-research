@@ -102,9 +102,18 @@ Squared MMD at the smallest and largest bandwidth.
 | MNIST | 9.89 | 0.0011 | 0.0031 | 0.0026 | 0.0047 |
 
 The ranking of IQP against bitflip is the same as in the paper. `dwave` and
-`genomic-805` agree closely. **On MNIST our values are clearly lower than the authors'
-and the reason is not known.** Evaluating on the 10,000 official test images instead did
-not explain it.
+`genomic-805` agree closely. On MNIST our values are lower than the authors', and this
+comes from the evaluation, not the model. The authors split the 10,000 test images into
+20 chunks of 500 and average the iqpopt loss over them (`plots/calc_mmd_loss.py`). Running
+that code (3000 operators, 3000 samples, 20 chunks) on the same published IQP model gives
+0.0032 at σ=9.89 and 0.0020 at σ=3.39, the authors' 0.0031 and 0.0020. The same code on
+all 10,000 images in one chunk gives 0.0011, our value. The estimator therefore returns
+larger values for small chunks, by about 1/(chunk size) (0.002 at 500); that this is its
+bias was not derived. The table above uses all test images, so it is smaller than the
+paper's numbers for MNIST; the comparison with the bitflip model is made with the same
+estimator and is unaffected. Only one model (IQP) was re-evaluated with the authors' code
+(`uv run python scripts/mnist_authors_estimator.py <chunks> <sigma> <splits>`, for example
+`20 9.88686 20` for the authors' setting and `1 9.88686 1` for all images at once).
 
 ## Matrix product states
 
