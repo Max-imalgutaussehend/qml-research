@@ -10,7 +10,8 @@ classically and would be sampled on quantum hardware.
 | `data/` | Paper repository and prepared datasets, shared by both subprojects, not in Git |
 
 Everything so far runs locally (exact calculation, classical estimators, matrix product
-states). Nothing has been run on quantum hardware.
+states). One 16-qubit run on IBM hardware (`ibm_kingston`) is described in
+`follow-up-study/README.md`.
 
 ## Research summary
 
@@ -41,6 +42,10 @@ dataset.
 - A success for MNIST (the sparse circuit is as good as the full one), no success for
   `dwave` and `genomic-805`, and on `2D_ising` the question does not arise because the
   two-qubit gates are redundant.
+- Hardware (`ibm_kingston`, one run): the full `2D_ising` circuit (419 CZ) is close to
+  noise (MMD² 0.021 against 0.0002 ideal), while the 5% circuit (91 CZ) reaches 0.0084 and
+  is better on hardware although worse ideally. So sparsification pays off on real
+  devices, but only one run was made and no spread was measured.
 - Cost side: on 16 qubits the top 5% need 12 to 78 CZ gates on a heavy-hex layout
   instead of 412 to 441, and bond dimension 2 to 4 for exact matrix product state
   simulation. For the large pruned circuits a truncated matrix product state did not
@@ -48,7 +53,8 @@ dataset.
 
 **Limits.** One trained model per dataset and one retraining seed per choice, 1000
 retraining steps for the large models, and quality judged by squared MMD only. The MNIST
-claim is relative to our own full model, which differs from the authors'. No hardware
-run; whether the sparse circuits survive noise is untested.
+claim is relative to our own full model, which differs from the authors'. One
+hardware run (five 16-qubit circuits, no repetition); the large pruned circuits do not fit
+on current devices.
 
 Details and all numbers: `iqp-reproduction/README.md`, `follow-up-study/README.md`.

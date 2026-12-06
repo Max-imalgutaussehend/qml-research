@@ -123,6 +123,53 @@ the top 1%, 2000 samples, MMD² at σ = 7.76 (estimator: 0.047): χ=4 gives 0.05
 χ=16 0.0499, χ=64 0.0493 (4.5 minutes). χ=256 did not finish in the time limit. The
 sampling noise of these 2000-sample values has not been measured.
 
+## Hardware run (IBM ibm_kingston)
+
+Five retrained circuits with gates on one and two qubits only were run once on
+`ibm_kingston` (156 qubits, Heron), 10,000 shots each, in one job with dynamical
+decoupling and no error mitigation. All commands run in this folder; **only a person
+submits jobs**, `plan`, `fetch` and `analyze` send nothing.
+
+```bash
+uv add qiskit-ibm-runtime    # once; save the account with QiskitRuntimeService.save_account
+uv run follow-up-study hardware plan
+uv run follow-up-study hardware submit                 # dry run: prints the cost
+uv run follow-up-study hardware submit --yes-submit    # asks for a typed confirmation
+uv run follow-up-study hardware fetch                  # results of an interrupted run
+uv run follow-up-study hardware analyze
+```
+
+`plan` transpiles for the backend, simulates the transpiled circuit (with routing) with
+a matrix product state of bond dimension 256, which is exact for 16 qubits, and requires
+means and covariances to match the exact distribution within five standard errors of the
+shot noise. It estimates the QPU time (circuit duration, repetition delay, assumed
+overheads, safety factor 1.5), compares it with the remaining free budget reported by
+IBM, and writes `outputs/hardware/plan.json`. `submit` refuses to run if the plan failed,
+a circuit file changed, or jobs were submitted before.
+
+Squared MMD against the test data, ideal (noise-free, exact) and on hardware. Lower is
+better; a uniform distribution gives 0.029 / 0.069 on `2D_ising` and 0.038 / 0.115 on
+`8_blobs` (σ = 0.6 / 1.3).
+
+| Circuit | CZ | σ=0.6 ideal | σ=0.6 hardware | σ=1.3 ideal | σ=1.3 hardware |
+|---|---|---|---|---|---|
+| 2D_ising, 100% | 419 | 0.0002 | 0.021 | 0.0007 | 0.036 |
+| 2D_ising, 5% | 91 | 0.0018 | 0.0084 | 0.0033 | 0.0067 |
+| 2D_ising, 1% | 31 | 0.0024 | 0.0077 | 0.0030 | 0.0045 |
+| 8_blobs, 100% | 500 | 0.023 | 0.032 | 0.013 | 0.036 |
+| 8_blobs, 5% | 12 | 0.033 | 0.033 | 0.027 | 0.028 |
+
+- The error grows with the number of CZ gates. The full `2D_ising` circuit is close to
+  noise on hardware, although it is the best circuit ideally.
+- On hardware the 5% `2D_ising` circuit is better than the full one at both bandwidths,
+  although it is worse without noise. For `8_blobs` the 5% circuit is equal at σ=0.6 and
+  better at σ=1.3.
+- The job used 16 s of QPU time (estimate 28 s, 42 s with safety factor).
+- One run only: the spread of the hardware values was not measured, so the differences
+  between the pruned circuits (1% against 5%) are not reliable. The circuits are the
+  1+2-body models, which are worse than the full models ideally; the pruned large models
+  do not fit on 156 qubits.
+
 ## Limits
 
 - One trained model per dataset (the published parameters); no repetition over
@@ -131,5 +178,5 @@ sampling noise of these 2000-sample values has not been measured.
 - Large datasets are judged by the squared MMD only.
 - The MNIST reproduction does not match the authors' values (see
   `../iqp-reproduction/`).
-- No quantum hardware. Sampling the pruned large circuits is not verified: the matrix
-  product state results above are not converged.
+- Hardware: one run of five 16-qubit circuits. Sampling the pruned large circuits is
+  not verified: the matrix product state results above are not converged.

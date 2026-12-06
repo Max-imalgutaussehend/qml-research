@@ -1,0 +1,57 @@
+{
+  "28b16e049812fc7edd9f1b4158f2c21a52dbde04ea07fa5f4d94c5bfe7e3da88:256:20000": {
+    "mps_bond": 256,
+    "mps_shots": 20000,
+    "tolerance": 0.035355339059327376,
+    "max_mean_error": 0.014000000000000014,
+    "max_cov_error": 0.017294233749818255,
+    "sampling_only_cov_error": 0.016254762884032325,
+    "mmd2_noise_free_low_sigma": 0.00019379816214681878,
+    "ok": true,
+    "seconds": 545.3
+  },
+  "09f0ce996cb98282289fbb6dfbff6014f0cf28e83098c7531088b522a5d55bbc:256:20000": {
+    "mps_bond": 256,
+    "mps_shots": 20000,
+    "tolerance": 0.035355339059327376,
+    "max_mean_error": 0.008299999999999958,
+    "max_cov_error": 0.016978609209483686,
+    "sampling_only_cov_error": 0.015094773888730373,
+    "mmd2_noise_free_low_sigma": 0.0017267595637198915,
+    "ok": true,
+    "seconds": 539.7
+  },
+  "8c0442f7d8d9283cd68ad695fbc299e90d085999df1058a0bd8bd6a0a3411ecb:256:20000": {
+    "mps_bond": 256,
+    "mps_shots": 20000,
+    "tolerance": 0.035355339059327376,
+    "max_mean_error": 0.008599999999999972,
+    "max_cov_error": 0.0191594672343105,
+    "sampling_only_cov_error": 0.01198336096776842,
+    "mmd2_noise_free_low_sigma": 0.002407526714418913,
+    "ok": true,
+    "seconds": 598.8
+  },
+  "ace57c648472d8bbc9a95b660709da5b9c07944b3b722ae2dbfd8cd10e9d746d:256:20000": {
+    "mps_bond": 256,
+    "mps_shots": 20000,
+    "tolerance": 0.035355339059327376,
+    "max_mean_error": 0.014393429714673417,
+    "max_cov_error": 0.01587633180565025,
+    "sampling_only_cov_error": 0.014457297276879305,
+    "mmd2_noise_free_low_sigma": 0.023364049085868213,
+    "ok": true,
+    "seconds": 15.5
+  },
+  "8928659ee83f887276462a1a86de2bb37470fed07a91cdb6acde23fb3b5747ca:256:20000": {
+    "mps_bond": 256,
+    "mps_shots": 20000,
+    "tolerance": 0.035355339059327376,
+    "max_mean_error": 0.014536324158868408,
+    "max_cov_error": 0.018016102112487054,
+    "sampling_only_cov_error": 0.023441246317968012,
+    "mmd2_noise_free_low_sigma": 0.033038512791064234,
+    "ok": true,
+    "seconds": 3.4
+  }
+}
