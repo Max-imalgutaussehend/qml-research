@@ -91,12 +91,14 @@ Large datasets, retrained for at most 1000 steps, MMD² at the largest bandwidth
 
 - **MNIST:** with retraining, the top 5% of the two-qubit gates (about 15,000 of
   307,000) reach the quality of the full model; the top 1% are close. Random choice of
-  the same number is clearly worse. This is the strongest result of the study.
+  the same number is clearly worse. This is the strongest result of the study. It holds
+  over three retraining seeds (0 to 2, 5%, σ=9.89): top 0.00104 ± 0.00002, random
+  0.00258 ± 0.00006, full model 0.0011 (`outputs/retrain_MNIST_seeds.csv`).
 - **dwave:** retraining helps, and choice by |θ| is better than random, but both stay far
   from the full model.
 - **genomic-805:** retraining helps a lot, choice by |θ| is slightly better than random,
   and the result is still five times worse than the full model.
-- Runs are limited to 1000 steps and one seed; several stopped on the convergence
+- Runs are limited to 1000 steps and one seed (three for MNIST at 5%); several stopped on the convergence
   criterion after 670 to 940 steps, the `dwave` top-5% run at the limit. Differences of
   a few percent between top and random on `genomic-805` are within what one seed can
   show.
@@ -220,7 +222,7 @@ CZ counts differ between selections because of routing):
 
 - One trained model per dataset (the published parameters); no repetition over
   training seeds of the starting model.
-- Retraining uses the original hyperparameters; one seed per choice, except where stated.
+- Retraining uses the original hyperparameters; one seed per choice, except MNIST at 5% (three seeds).
 - Large datasets are judged by the squared MMD only, estimated over all 10,000 test
   images. The authors' estimator on chunks of 500 images gives larger values (see
   `../iqp-reproduction/`); all comparisons in this study use one estimator.

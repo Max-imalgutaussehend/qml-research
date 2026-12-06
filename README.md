@@ -32,7 +32,7 @@ dataset.
 
 | Dataset | Top 5% / top 1% after retraining | Selection by \|θ\| vs random |
 |---|---|---|
-| MNIST (784 bit) | 5%: as good as the full model (MMD² 0.0010 vs 0.0011); 1%: 0.0018 | clearly better (random 0.0027) |
+| MNIST (784 bit) | 5%: as good as the full model (MMD² 0.0010 vs 0.0011); 1%: 0.0018 | clearly better (random 0.0027; three seeds: 0.00104 ± 0.00002 vs 0.00258 ± 0.00006) |
 | dwave (484 bit) | 0.030 / 0.039 vs 0.0072 full | better, but far from full model |
 | genomic-805 | 0.0057 / 0.0068 vs 0.0011 full | slightly better, within one-seed noise |
 | 2D_ising (16 bit, higher-order gates kept) | no loss, even with **no** two-qubit gates | no difference |
@@ -55,7 +55,7 @@ dataset.
   simulation. For the large pruned circuits a truncated matrix product state did not
   converge (`dwave`, top 1%, bond dimension up to 64).
 
-**Limits.** One trained model per dataset and one retraining seed per choice, 1000
+**Limits.** One trained model per dataset and one retraining seed per choice (three for MNIST at 5%), 1000
 retraining steps for the large models, and quality judged by squared MMD only. The MNIST
 claim is relative to our own full model, which differs from the authors'. Hardware
 only for 16-qubit circuits (two jobs, one device); the large pruned circuits do not fit on
