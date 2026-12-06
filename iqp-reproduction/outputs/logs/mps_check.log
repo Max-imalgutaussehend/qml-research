@@ -1,0 +1,15 @@
+{'dataset': '2D_ising', 'source': 'published', 'max_bond': 1, 'tvd_to_exact': np.float64(0.9079102130942754), 'mmd2_sigma0.6': 0.5095340382840193, 'test_nll': 435.55445592545556}
+{'dataset': '2D_ising', 'source': 'published', 'max_bond': 2, 'tvd_to_exact': np.float64(0.7965881644142326), 'mmd2_sigma0.6': 0.11493988378469788, 'test_nll': 112.01513999630968}
+{'dataset': '2D_ising', 'source': 'published', 'max_bond': 4, 'tvd_to_exact': np.float64(0.8344903173800683), 'mmd2_sigma0.6': 0.02869916130535148, 'test_nll': 26.1681731079574}
+{'dataset': '2D_ising', 'source': 'published', 'max_bond': 8, 'tvd_to_exact': np.float64(0.6607645859303211), 'mmd2_sigma0.6': 0.025893192386756525, 'test_nll': 9.399853067817771}
+{'dataset': '2D_ising', 'source': 'published', 'max_bond': 16, 'tvd_to_exact': np.float64(0.4170334193921973), 'mmd2_sigma0.6': 0.01343074208206504, 'test_nll': 8.223851686892255}
+{'dataset': '2D_ising', 'source': 'published', 'max_bond': 32, 'tvd_to_exact': np.float64(0.36746127206476303), 'mmd2_sigma0.6': 0.01286825429445275, 'test_nll': 8.133635627308678}
+{'dataset': '2D_ising', 'source': 'published', 'max_bond': 64, 'tvd_to_exact': np.float64(0.31557581895122905), 'mmd2_sigma0.6': 0.007595882658736457, 'test_nll': 7.992295740541465}
+ dataset    source  max_bond  tvd_to_exact  mmd2_sigma0.6   test_nll
+2D_ising published         1      0.907910       0.509534 435.554456
+2D_ising published         2      0.796588       0.114940 112.015140
+2D_ising published         4      0.834490       0.028699  26.168173
+2D_ising published         8      0.660765       0.025893   9.399853
+2D_ising published        16      0.417033       0.013431   8.223852
+2D_ising published        32      0.367461       0.012868   8.133636
+2D_ising published        64      0.315576       0.007596   7.992296

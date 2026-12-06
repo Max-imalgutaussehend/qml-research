@@ -1,0 +1,2 @@
+{'dataset': 'dwave', 'fraction': 0.01, 'mean_degree': 4.83, 'log2_rank_bound': 12, 'max_bond': 64}
+{'dataset': 'dwave', 'fraction': 0.01, 'mean_degree': 4.83, 'log2_rank_bound': 12, 'max_bond': 64, 'seconds': 268.3, 'sigma': 7.76208735, 'mmd2_mps_samples': 0.04933147682849903, 'mmd2_estimator': 0.046716270597537905}

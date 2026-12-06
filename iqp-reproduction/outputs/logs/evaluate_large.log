@@ -1,0 +1,25 @@
+{'dataset': 'dwave', 'model': 'IqpSimulator', 'sigma': 3.92775, 'mmd2': np.float64(0.0037376440079244836), 'stderr': np.float64(0.00018022023243967374), 'authors_mmd2': 0.0041783041466835, 'authors_stderr': 7.647323696491736e-05}
+{'dataset': 'dwave', 'model': 'IqpSimulatorBitflip', 'sigma': 3.92775, 'mmd2': np.float64(0.010035014452817568), 'stderr': np.float64(0.0003472604726402423), 'authors_mmd2': 0.0105060540851466, 'authors_stderr': 4.9390174582724816e-05}
+{'dataset': 'dwave', 'model': 'IqpSimulator', 'sigma': 7.76207, 'mmd2': np.float64(0.00717276828276858), 'stderr': np.float64(0.00032574743422795745), 'authors_mmd2': 0.0075646616157088, 'authors_stderr': 0.0001113327196574}
+{'dataset': 'dwave', 'model': 'IqpSimulatorBitflip', 'sigma': 7.76207, 'mmd2': np.float64(0.04168277986131123), 'stderr': np.float64(0.001220901259046393), 'authors_mmd2': 0.0435431033137516, 'authors_stderr': 0.0001201990228219}
+{'dataset': 'genomic-805', 'model': 'IqpSimulator', 'sigma': 4.26215, 'mmd2': np.float64(6.933759585993426e-05), 'stderr': np.float64(7.606504138331262e-06), 'authors_mmd2': 6.591762078057401e-05, 'authors_stderr': 7.93388963396048e-05}
+{'dataset': 'genomic-805', 'model': 'IqpSimulatorBitflip', 'sigma': 4.26215, 'mmd2': np.float64(0.00011636177750369154), 'stderr': np.float64(1.983311011081477e-05), 'authors_mmd2': 0.0001466701787286, 'authors_stderr': 5.207271732814036e-06}
+{'dataset': 'genomic-805', 'model': 'IqpSimulator', 'sigma': 10.01872, 'mmd2': np.float64(0.0010608621798027555), 'stderr': np.float64(3.1067902671254224e-05), 'authors_mmd2': 0.0010998287500181, 'authors_stderr': 0.0002388312235405}
+{'dataset': 'genomic-805', 'model': 'IqpSimulatorBitflip', 'sigma': 10.01872, 'mmd2': np.float64(0.00697337567774163), 'stderr': np.float64(0.00019664617351553134), 'authors_mmd2': 0.0071365229909111, 'authors_stderr': 0.0004685764360411}
+{'dataset': 'MNIST', 'model': 'IqpSimulator', 'sigma': 3.37665, 'mmd2': np.float64(0.0013769609141819036), 'stderr': np.float64(4.0808258077991154e-05), 'authors_mmd2': 0.0019769871448095, 'authors_stderr': 0.0001073002811992}
+{'dataset': 'MNIST', 'model': 'IqpSimulatorBitflip', 'sigma': 3.37665, 'mmd2': np.float64(0.0028066118234368505), 'stderr': np.float64(0.00012162844788647648), 'authors_mmd2': 0.0034150943238494, 'authors_stderr': 0.0001343257384667}
+{'dataset': 'MNIST', 'model': 'IqpSimulator', 'sigma': 9.88685, 'mmd2': np.float64(0.0011158154540993352), 'stderr': np.float64(8.139702328314278e-05), 'authors_mmd2': 0.0031257732108254, 'authors_stderr': 0.0005612552677236}
+{'dataset': 'MNIST', 'model': 'IqpSimulatorBitflip', 'sigma': 9.88685, 'mmd2': np.float64(0.002572451726308973), 'stderr': np.float64(0.00023308596808741398), 'authors_mmd2': 0.0046806278902148, 'authors_stderr': 0.0006285173796806}
+    dataset               model    sigma     mmd2   stderr  authors_mmd2  authors_stderr
+      dwave        IqpSimulator  3.92775 0.003738 0.000180      0.004178        0.000076
+      dwave IqpSimulatorBitflip  3.92775 0.010035 0.000347      0.010506        0.000049
+      dwave        IqpSimulator  7.76207 0.007173 0.000326      0.007565        0.000111
+      dwave IqpSimulatorBitflip  7.76207 0.041683 0.001221      0.043543        0.000120
+genomic-805        IqpSimulator  4.26215 0.000069 0.000008      0.000066        0.000079
+genomic-805 IqpSimulatorBitflip  4.26215 0.000116 0.000020      0.000147        0.000005
+genomic-805        IqpSimulator 10.01872 0.001061 0.000031      0.001100        0.000239
+genomic-805 IqpSimulatorBitflip 10.01872 0.006973 0.000197      0.007137        0.000469
+      MNIST        IqpSimulator  3.37665 0.001377 0.000041      0.001977        0.000107
+      MNIST IqpSimulatorBitflip  3.37665 0.002807 0.000122      0.003415        0.000134
+      MNIST        IqpSimulator  9.88685 0.001116 0.000081      0.003126        0.000561
+      MNIST IqpSimulatorBitflip  9.88685 0.002572 0.000233      0.004681        0.000629

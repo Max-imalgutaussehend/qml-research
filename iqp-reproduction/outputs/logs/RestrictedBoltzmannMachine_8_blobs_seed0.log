@@ -1,0 +1,1 @@
+{"model": "RestrictedBoltzmannMachine", "dataset": "8_blobs", "seed": 0, "max_steps_override": null, "steps_run": 0, "seconds": 75.4}

@@ -1,0 +1,1 @@
+{'dataset': 'dwave', 'fraction': 0.01, 'mean_degree': 4.83, 'log2_rank_bound': 12, 'max_bond': 256}

@@ -1,0 +1,37 @@
+[project]
+name = "iqp-reproduction"
+version = "0.1.0"
+description = "Reproduction of 'Train on classical, deploy on quantum' (arXiv:2503.02934)"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "iqpopt",
+    "qml-benchmarks",
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "jax",
+    "flax",
+    "optax",
+    "jaxopt",
+    "pandas",
+    "pyyaml",
+    "matplotlib",
+    "networkx",
+    "qiskit",
+    "qiskit-aer",
+]
+
+[project.scripts]
+iqp-reproduction = "iqp_reproduction.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+iqpopt = { git = "https://github.com/XanaduAI/iqpopt", rev = "18ae042" }
+qml-benchmarks = { git = "https://github.com/XanaduAI/qml-benchmarks", rev = "95e5a07" }
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
